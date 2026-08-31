@@ -6,6 +6,14 @@ source_count: 80
 tags: []
 ---
 
+## 2026-08-20 | 新增实体页 | FICO
+- 主题：新增 IDCNGRIR_BNG 并更新 IDCNGRIR_GNB
+- 来源：用户实际操作经验
+- 改动：
+  - 新增 [[wiki/fico/entities/IDCNGRIR_BNG]]：已开票但未交货报表（在途物资）
+  - 更新 [[wiki/fico/entities/IDCNGRIR_GNB]]：补充与 BNG 的区别和 F.13/F.19 关系
+- 结论：GNB（收了货没来票）→ 应付暂估；BNG（来了票没收货）→ 在途物资
+
 ## 2026-08-20 | 新增概念页 | FICO
 - 主题：负过账概念
 - 来源：用户实际操作经验
