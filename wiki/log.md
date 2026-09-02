@@ -1,10 +1,18 @@
 ---
 module: shared
 kind: log
-updated: 2026-08-20
+updated: 2026-09-02
 source_count: 80
 tags: []
 ---
+
+## 2026-09-02 | 更新概念页 | FICO
+- 主题：补充 F-02 使用参考过账生成反向凭证功能
+- 来源：用户实际操作经验
+- 改动：
+  - [[wiki/fico/concepts/FI 凭证记账]]：在"参照已有凭证快速录入"部分新增"使用参考过账生成反向凭证"说明
+  - [[wiki/fico/entities/F-02]]：补充使用参考过账和产生冲销记账功能
+- 结论：勾选"产生冲销记账"可生成原凭证分录反向的预制凭证
 
 ## 2026-08-20 | 新增实体页 | FICO
 - 主题：新增 IDCNGRIR_BNG 并更新 IDCNGRIR_GNB
