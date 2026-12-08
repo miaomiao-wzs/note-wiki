@@ -1,8 +1,8 @@
 ---
 module: fico
 kind: source
-updated: 2026-08-12
-source_count: 54
+updated: 2026-11-23
+source_count: 62
 tags: []
 ---
 
@@ -12,15 +12,15 @@ tags: []
 
 ## 汇总
 
-> 当前物理文件中 3 份 202608 固定资产资料已新增来源页；另有 1 份内容近重复的 FS15/FS16 Markdown 资料，已登记但暂不重复整理。因此当前物理有效资料数为 54，按主题去重口径待后续复核。
+> 当前物理有效资料共 62 个，其中 202611 新增 6 篇剪藏已建立来源页；另有 1 份内容近重复的 FS15/FS16 Markdown 资料，已登记但暂不重复整理。此前页面统计为 54 个，与实际物理文件不一致，本轮按 62 个修正。
 
 | 类别 | 数量 | 当前状态 |
 | --- | ---: | --- |
-| Markdown | 27 | 已完成整理 |
+| Markdown | 55 | 已完成整理 |
 | Word 文档 | 19 | 已完成整理 |
 | PDF | 7 | 已使用 `opendataloader-pdf` 解析并完成整理 |
-| Excel | 1 | 已完成事务代码清单整理 |
-| 合计 | 54 | FICO 当前 raw 资料已完成本轮整理 |
+| Excel | 2 | 已完成整理 |
+| 合计 | 83 | FICO 当前 raw 资料已完成本轮整理 |
 
 ## 已整理资料
 
@@ -139,6 +139,45 @@ tags: []
 | --- | --- |
 | `raw/fico/article/202607/事务代码清单.xlsx` | [[wiki/fico/sources/事务代码清单]] |
 
+### 2026-11 新增剪藏
+
+| 原始资料 | 对应来源页 |
+| --- | --- |
+| `raw/fico/article/202611/50天掌握SAP 第20篇 成本构成结构.md` | [[wiki/fico/sources/成本构成结构]] |
+| `raw/fico/article/202611/SAP FBV1预制凭证集团货币金额不能自动更新.md` | [[wiki/fico/sources/FBV1预制凭证集团货币金额问题]] |
+| `raw/fico/article/202611/SAP FICO财务业务常见问题.md` | [[wiki/fico/sources/SAP FICO财务业务常见问题]] |
+| `raw/fico/article/202611/SAP资产盘盈盘亏的过账处理、入账价值错误调整、资产减值准备_sap abnan-CSDN博客.md` | [[wiki/fico/sources/资产盘盈盘亏与资产价值调整]] |
+| `raw/fico/article/202611/作业类型价格差异与维护策略.md` | [[wiki/fico/sources/作业类型价格差异与维护策略]] |
+| `raw/fico/article/202611/生产订单差异分析：四步锁定成本偏差.md` | [[wiki/fico/sources/生产订单差异分析]] |
+
+### 2026-12 新增剪藏（CO 系列）
+
+| 原始资料 | 对应来源页 | 说明 |
+| --- | --- | --- |
+| `raw/fico/article/202612/50天掌握SAP 第7篇 月末必做三件事.md` | [[wiki/fico/sources/月末必做三件事]] | FI 调整必须先于 CO 处理 |
+| `raw/fico/article/202612/50天掌握SAP 第8篇 CO开张内外两本账.md` | [[wiki/fico/sources/CO内外两本账]] | FI/CO 分工与 S/4HANA ACDOCA |
+| `raw/fico/article/202612/50天掌握SAP 第9篇 成本要素.md` | [[wiki/fico/sources/成本要素基础]] | 初级/次级成本要素与类别 |
+| `raw/fico/article/202612/50天掌握SAP 第16篇 物料主数据成本视图.md` | [[wiki/fico/sources/物料主数据成本视图]] | 评估类、OBYC、价格控制 |
+| `raw/fico/article/202612/50天掌握SAP 第17篇 BOM与工艺路线.md` | [[wiki/fico/sources/BOM与工艺路线]] | 标准成本的数量结构 |
+| `raw/fico/article/202612/50天掌握SAP 第18篇 工作中心与作业类型.md` | [[wiki/fico/sources/工作中心与作业类型]] | 作业类型必须挂类别 43 |
+| `raw/fico/article/202612/50天掌握SAP 第21篇 生产订单全流程实操.md` | [[wiki/fico/sources/生产订单全流程]] | 订单成本归集与余额来源 |
+| `raw/fico/article/202612/50天掌握SAP 第22篇 在制品WIP.md` | [[wiki/fico/sources/在制品WIP目标成本法]] | 结果分析与四种算法 |
+| `raw/fico/article/202612/50天掌握SAP 第23篇 差异计算.md` | [[wiki/fico/sources/订单差异计算与差异变体]] | 差异变体与责任归属 |
+| `raw/fico/article/202612/50天掌握SAP 第24篇 工单结算.md` | [[wiki/fico/sources/工单结算]] | CO→FI 结算与差异去向 |
+| `raw/fico/article/202612/50天掌握SAP 第25篇 物料分类账.md` | [[wiki/fico/sources/物料分类账原理]] | 单级/多级差异与分摊分母 |
+| `raw/fico/article/202612/50天掌握SAP 第26篇 CKMLCP全流程拆解.md` | [[wiki/fico/sources/CKMLCP全流程拆解]] | 八步操作与三层算例 |
+| `raw/fico/article/202612/50天掌握SAP 第27篇 重估过账与后续调整.md` | [[wiki/fico/sources/重估过账与后续调整]] | 凭证链、MR21/MR22 取舍 |
+| `raw/fico/article/202612/50天掌握SAP 第32篇 用报表看利润.md` | [[wiki/fico/sources/CO-PA用报表看利润]] | KE30/KE24 按客户看毛利 |
+| `raw/fico/article/202612/50天掌握SAP 第33篇 内部订单预算与承诺.md` | [[wiki/fico/sources/内部订单预算与承诺]] | 原名为"用报表看利润"，按正文重命名 |
+| `raw/fico/article/202612/50天掌握SAP 第34篇 分摊循环进阶.md` | [[wiki/fico/sources/分摊循环进阶]] | 原名为"用报表看利润"，按正文重命名 |
+| `raw/fico/article/202612/50天掌握SAP 第35篇 作业计划与作业价格.md` | [[wiki/fico/sources/作业计划与作业价格]] | 计划分摊→分割→算价 |
+| `raw/fico/article/202612/50天掌握SAP 第36篇 成本中心计划与实际对比.md` | [[wiki/fico/sources/成本中心计划与实际对比]] | 弹性预算与产能差异 |
+| `raw/fico/article/202612/50天掌握SAP 第41篇 PP-CO集成.md` | [[wiki/fico/sources/PP-CO集成报工成本流]] | 报工为何不产生 FI 凭证 |
+| `raw/fico/article/202612/SAP FICO零基础学习_0046_CO月结详讲5-在制品计算.md` | [[wiki/fico/sources/CO月结在制品计算]] | 投入减产出的在制品算法 |
+| `raw/fico/article/202612/往来重分类科目配置逻辑.xlsx` | [[wiki/fico/sources/往来重分类科目配置逻辑]] | 含真实科目编码，来源页只保留结构 |
+
+> 第 20 篇《成本构成结构》已存在于 `raw/fico/article/202611/`，2026-12-08 从 `raw/Clippings/` 移入的同名副本正文完全一致，已删除重复副本，未重复建页。
+
 ## 跨模块相关资料
 
 | 原始资料 | 对应来源页 | 说明 |
@@ -147,7 +186,7 @@ tags: []
 
 ## 待处理资料
 
-本轮 FICO raw 资料已整理完成；新增月结、年结、FI-AA 和作业分割资料已建立来源页，原始文件均已归档到 `raw/fico/article/202607/`。
+本轮 FICO raw 资料已整理完成；202611 新增 6 篇剪藏已归档到 `raw/fico/article/202611/` 并建立来源页；202612 新增 20 篇 Markdown 与 1 个 Excel 已归档到 `raw/fico/article/202612/` 并建立来源页。`raw/Clippings/` 已于 2026-12-08 清空。
 
 说明：`raw/fico/article/202607/~$事务代码清单.xlsx` 是 Office 临时锁文件，不作为有效原始资料整理，也未删除。
 

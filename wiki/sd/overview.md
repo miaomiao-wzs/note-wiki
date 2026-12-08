@@ -1,8 +1,8 @@
 ---
 module: sd
 kind: overview
-updated: 2026-07-23
-source_count: 17
+updated: 2026-11-23
+source_count: 19
 tags: []
 ---
 
@@ -30,6 +30,8 @@ tags: []
 - [[wiki/sd/sources/SAP SD非常见配置点]]
 - [[wiki/sd/sources/SD 出口与 Intrastat]]：出口文档、Intrastat 和贸易合规
 - [[wiki/sd/sources/SD Rebate]]：返利协议、应计和结算
+- [[wiki/sd/sources/SD换货流程常用解决方案]]：四种换货方案与选型
+- [[wiki/sd/sources/SD跨月收入成本配比]]：发货与开票跨月的配比处理
 - [[wiki/sd/entities/VA01]]：创建销售凭证
 - [[wiki/sd/entities/VA02]]：修改销售凭证
 - [[wiki/sd/entities/VA03]]：显示销售凭证
@@ -39,6 +41,8 @@ tags: []
 - [[wiki/sd/concepts/SD客户资质校验]]：客户资质校验
 - [[wiki/sd/concepts/SD物料销售视图]]：物料销售视图
 - [[wiki/sd/concepts/销售ATP确认]]：ATP 确认
+- [[wiki/sd/concepts/销售换货]]：换货方案与配置边界
+- [[wiki/sd/concepts/跨月收入成本配比]]：cut-off、计提与冲回
 
 ## 已整理来源
 
@@ -57,6 +61,8 @@ tags: []
 | `raw/sd/article/202607/销售下单客户资质校验业务逻辑.md` | [[wiki/sd/sources/销售下单客户资质校验业务逻辑]] |
 | `raw/sd/article/202607/销售退货物料移动类型配置.md` | [[wiki/sd/sources/销售退货物料移动类型配置]] |
 | `raw/sd/article/202607/SAP SD非常见配置点.pdf` | [[wiki/sd/sources/SAP SD非常见配置点]] |
+| `raw/sd/article/202611/SAP SD 换货流程常用解决方案.md` | [[wiki/sd/sources/SD换货流程常用解决方案]] |
+| `raw/sd/article/202611/发货在本月，开票在下月：SAP SD 跨月配比到底怎么解.md` | [[wiki/sd/sources/SD跨月收入成本配比]] |
 
 ## 核心概念
 
@@ -78,6 +84,8 @@ tags: []
 - [[wiki/sd/concepts/出口与贸易合规]]
 - [[wiki/sd/concepts/Intrastat]]
 - [[wiki/sd/concepts/SD Rebate 与返利应计]]
+- [[wiki/sd/concepts/销售换货]]
+- [[wiki/sd/concepts/跨月收入成本配比]]
 
 ## 当前状态
 

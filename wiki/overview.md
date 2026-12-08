@@ -1,8 +1,8 @@
 ---
 module: shared
 kind: overview
-updated: 2026-08-13
-source_count: 78
+updated: 2026-11-23
+source_count: 112
 tags: []
 ---
 
@@ -20,15 +20,16 @@ tags: []
 
 ## 当前 raw 整理状态
 
-- 当前 `raw/` 下有效原始资料按文件口径共 78 个；按 SHA-256 去重当前仍为 78 个。`raw/Clippings/` 中 4 篇 Markdown 已迁移到 FICO 和 shared 的 202608 目录；18 张集成测试流程图归档到 `raw/assets/`，不重复计入原始资料。
-- FICO 当前 54 个模块内有效原始资料（含 3 篇 202608 固定资产资料）已整理，详见 [[wiki/fico/sources/raw资料清单]]。
+- 当前 `raw/` 下有效原始资料按文件口径共 112 个；按 SHA-256 去重当前为 112 个。`raw/Clippings/` 中 11 篇 Markdown 已于 2026-11-23 迁移到 FICO、SD、MM、PP 和 accounting 的 202611 目录；20 篇 Markdown 与 1 个 Excel 已于 2026-12-08 迁移到 `raw/fico/article/202612/`；18 张集成测试流程图归档到 `raw/assets/`，不重复计入原始资料。
+- FICO 当前 83 个模块内有效原始资料，详见 [[wiki/fico/sources/raw资料清单]]。
 - shared 当前 1 个跨模块项目集成测试 Markdown 已整理，详见 [[wiki/shared/sources/raw资料清单]]。
-- accounting 当前 5 个有效 raw 文件，按规范/主题去重为 4 份；两份 2022 年教材原始 PDF 已移除，但来源页和历史整理内容保留；新增网络教育/实务参考文章均标记 `status: unknown`，详见 [[wiki/accounting/sources/raw资料清单]]。
+- accounting 当前 6 个有效 raw 文件，按规范/主题去重为 5 份；两份 2022 年教材原始 PDF 已移除，但来源页和历史整理内容保留；新增网络教育/实务参考文章均标记 `status: unknown`，详见 [[wiki/accounting/sources/raw资料清单]]。
 - ABAP 当前 1 个有效原始资料已整理，详见 [[wiki/abap/sources/raw资料清单]]。
-- SD 当前 17 个有效原始资料已整理，详见 [[wiki/sd/sources/raw资料清单]]。
-- MM 当前无独立 raw 原始资料，但已从 SD 目录中识别并整理 1 个 MM/FICO 跨模块来源页：[[wiki/mm/sources/SAP-MM费用类采购通过物料组确定科目]]。
+- SD 当前 19 个有效原始资料已整理，详见 [[wiki/sd/sources/raw资料清单]]。
+- MM 当前 1 个模块内有效原始资料；另有 1 个从 SD 目录识别并整理的 MM/FICO 跨模块来源页：[[wiki/mm/sources/SAP-MM费用类采购通过物料组确定科目]]。
+- PP 当前 1 个有效原始资料已整理，详见 [[wiki/pp/sources/raw资料清单]]。
 - `raw/assets/` 是 raw Markdown 图片附件目录，不单独整理成来源页。
-- `raw/pp/`、`raw/qm/` 当前只有占位文件，暂无有效原始资料。
+- `raw/qm/` 当前只有占位文件，暂无有效原始资料。
 - `raw/shared/` 当前有 1 个跨模块项目集成测试 Markdown，已建立 [[wiki/shared/sources/SAP项目集成测试业务流程与事务码]]；其 18 张流程图归档在 `raw/assets/`，不单独计入来源页。
 
 ## 终端 Claude 使用方式
@@ -63,6 +64,8 @@ Claude 应主动根据问题检索 `wiki/` 中已有页面，并用中文给出�
 
 ## 最新补充
 
+- 2026-12-08：完成 `raw/Clippings/` 20 篇 Markdown 与 1 个 Excel 的模块归档，新增 21 个来源页、1 个概念页（在制品）、1 个实体页（`KKA0`），覆盖 CO 成本核算全链条：成本要素、物料计价、BOM 与工艺路线、作业类型与价格、生产订单、在制品、差异变体、工单结算、物料分类账与 CKMLCP、重估调整、分摊循环、成本中心弹性预算、PP-CO 集成，以及往来重分类科目配置。删除 1 篇与 202611 重复的剪藏。
+- 2026-11-23：完成 `raw/Clippings/` 11 篇剪藏的模块归档和知识沉淀，新增 11 个来源页、9 个概念页，覆盖成本构成结构、作业价格差异、生产订单差异、资产盘盈盘亏、预制凭证集团货币异常、SD 换货、SD 跨月配比、MM MRP、PP 离散/流程制造和成本计算公式。
 - 已整理 `F-02 特别总账录入` 相关来源页、概念页和综合操作手册。
 - 已新增 SD 模块，并整理 `SAP S4HANA销售订单处理（从询价到合同）`。
 - 已新增 ABAP 异常处理主题，并整理 `ABAP 异常处理基础与核心概念`。

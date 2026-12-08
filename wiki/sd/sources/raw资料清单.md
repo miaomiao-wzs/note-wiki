@@ -1,8 +1,8 @@
 ---
 module: sd
 kind: source
-updated: 2026-07-23
-source_count: 17
+updated: 2026-11-23
+source_count: 19
 tags: []
 ---
 
@@ -14,10 +14,10 @@ tags: []
 
 | 类别 | 数量 | 当前状态 |
 | --- | ---: | --- |
-| Markdown | 14 | 已完成整理 |
+| Markdown | 16 | 已完成整理 |
 | PDF | 3 | 已使用 `opendataloader-pdf` 解析并完成整理 |
 | Web | 0 | 暂无 |
-| 合计 | 17 | SD 当前 raw 资料已完成本轮整理 |
+| 合计 | 19 | SD 当前 raw 资料已完成本轮整理 |
 
 ## 已整理资料
 
@@ -39,6 +39,8 @@ tags: []
 | `raw/sd/article/202607/销售退货物料移动类型配置.md` | [[wiki/sd/sources/销售退货物料移动类型配置]] | 已补充 7 张配置截图 |
 | `raw/sd/article/202607/SAP SD 出口业务全链路与 Intrastat.md` | [[wiki/sd/sources/SD 出口与 Intrastat]] |
 | `raw/sd/article/202607/SAP SD 返利管理与 Rebate.md` | [[wiki/sd/sources/SD Rebate]] |
+| `raw/sd/article/202611/SAP SD 换货流程常用解决方案.md` | [[wiki/sd/sources/SD换货流程常用解决方案]] |
+| `raw/sd/article/202611/发货在本月，开票在下月：SAP SD 跨月配比到底怎么解.md` | [[wiki/sd/sources/SD跨月收入成本配比]] |
 
 ### PDF
 
@@ -50,7 +52,7 @@ tags: []
 
 ## 待处理资料
 
-本轮 SD raw 资料已整理完成；新增出口/Intrastat 与 Rebate 剪藏已归档并建立来源页。
+本轮 SD raw 资料已整理完成；202611 新增换货和跨月配比两篇剪藏已归档并建立来源页。
 
 ## 说明
 

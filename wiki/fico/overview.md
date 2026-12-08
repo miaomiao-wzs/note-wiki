@@ -1,8 +1,8 @@
 ---
 module: fico
 kind: overview
-updated: 2026-08-12
-source_count: 54
+updated: 2026-11-23
+source_count: 62
 tags: []
 ---
 
@@ -21,6 +21,8 @@ tags: []
 ## 常用入口
 
 - [[wiki/fico/sources/raw资料清单]]：FICO 原始资料清单
+- [[wiki/fico/sources/ZFIR053取数与重分类逻辑-v1]]：已核对的主程序取数、科目映射与金额方向说明
+- [[wiki/fico/sources/ZFIR046N取数与前置单据汇总逻辑-v1]]：日期和科目筛选、前置单据号改写、汇总与缺数核对
 - [[wiki/fico/synthesis/FICO 原始资料后续整理计划]]：后续整理计划
 - [[wiki/fico/entities/]]：实体页
 - [[wiki/fico/entities/SCC4]]：客户端更改和传输控制
@@ -139,6 +141,55 @@ tags: []
 - [[wiki/fico/sources/SAP系统已使用凭证类型分析]]：系统实际使用的 34 个凭证类型分类、来源和业务边界
 - [[wiki/fico/sources/ZFIR020实际成本进销存报表使用手册]]：实际成本进销存报表取数逻辑、字段说明和对账方法
 
+### 2026-11 新增剪藏
+
+- [[wiki/fico/sources/成本构成结构]]：成本构成结构、视图与 CO-PA 衔接
+- [[wiki/fico/sources/FBV1预制凭证集团货币金额问题]]：`BSEG-HWMET = E` 导致的集团货币金额异常
+- [[wiki/fico/sources/SAP FICO财务业务常见问题]]：FICO 常见问题概览，含两处待核实差异
+- [[wiki/fico/sources/资产盘盈盘亏与资产价值调整]]：资产盘盈盘亏、价值调整和减值入口
+- [[wiki/fico/sources/作业类型价格差异与维护策略]]：计划价与实际价差异及月结传导
+- [[wiki/fico/sources/生产订单差异分析]]：四步法定位生产订单成本偏差
+
+### 2026-12 新增剪藏（CO 系列）
+
+**CO 基础与计价**
+
+- [[wiki/fico/sources/CO内外两本账]]：FI 与 CO 的分工，S/4HANA ACDOCA 同源
+- [[wiki/fico/sources/成本要素基础]]：初级/次级成本要素、类别与 `OKB9`
+- [[wiki/fico/sources/物料主数据成本视图]]：评估类、`OBYC` 事务键、价格控制 S/V
+- [[wiki/fico/sources/BOM与工艺路线]]：标准成本的数量结构
+- [[wiki/fico/sources/工作中心与作业类型]]：作业类型必须挂类别 43
+- [[wiki/fico/sources/作业计划与作业价格]]：计划分摊→分割→算价
+
+**生产与结算**
+
+- [[wiki/fico/sources/生产订单全流程]]：订单成本归集与余额来源
+- [[wiki/fico/sources/在制品WIP目标成本法]]：结果分析与四种算法
+- [[wiki/fico/sources/订单差异计算与差异变体]]：差异拆分与责任归属
+- [[wiki/fico/sources/工单结算]]：CO→FI 结算与差异三条去路
+- [[wiki/fico/sources/PP-CO集成报工成本流]]：报工为何不产生 FI 凭证
+- [[wiki/fico/sources/CO月结在制品计算]]：投入减产出的在制品算法
+
+**物料账与成本中心**
+
+- [[wiki/fico/sources/物料分类账原理]]：单级/多级差异与分摊分母
+- [[wiki/fico/sources/CKMLCP全流程拆解]]：八步操作与三层算例
+- [[wiki/fico/sources/重估过账与后续调整]]：凭证链与 `MR21`/`MR22`
+- [[wiki/fico/sources/分摊循环进阶]]：动因选择与统计指标
+- [[wiki/fico/sources/成本中心计划与实际对比]]：弹性预算与产能差异
+
+**月结、预算与报表**
+
+- [[wiki/fico/sources/月末必做三件事]]：FI 调整必须先于 CO 处理
+- [[wiki/fico/sources/内部订单预算与承诺]]：预算 − 承诺 − 实际
+- [[wiki/fico/sources/CO-PA用报表看利润]]：`KE30`/`KE24` 按客户看毛利（企业当前未启用 CO-PA）
+- [[wiki/fico/sources/往来重分类科目配置逻辑]]：`OBBV` 科目映射（已脱敏）
+
+**综合页**
+
+- [[wiki/fico/synthesis/物料分类账月结口径]]：物料账六页的口径与阅读顺序
+- [[wiki/fico/synthesis/50天掌握SAP CO系列口径校准]]：系列文章冲突点与判断
+
 ## 核心概念
 
 - [[wiki/fico/concepts/FI 凭证记账]]
@@ -162,9 +213,15 @@ tags: []
 - [[wiki/fico/concepts/生产工单收货与质检取样成本]]
 - [[wiki/fico/concepts/财务报表勾稽检查]]
 - [[wiki/fico/concepts/生产工单跨月TECO与物料差异结算]]
+- [[wiki/fico/concepts/在制品]]
 - [[wiki/fico/concepts/物料价格控制]]
+- [[wiki/fico/concepts/已过账凭证调整]]
+- [[wiki/fico/concepts/成本构成结构]]
+- [[wiki/fico/concepts/资产盘盈盘亏]]
+- [[wiki/fico/concepts/作业价格差异]]
+- [[wiki/fico/concepts/生产订单差异]]
 - [[wiki/fico/sources/FI-AA 事务类型]]
 
 ## 当前状态
 
-`raw/fico/` 当前 54 个有效原始资料已完成本轮整理，包含 3 篇 202608 固定资产资料；物理文件中原有 FS15/FS16 近重复资料仍保留。
+`raw/fico/` 当前 62 个有效原始资料已完成本轮整理，包含 3 篇 202608 固定资产资料和 6 篇 202611 剪藏；物理文件中原有 FS15/FS16 近重复资料仍保留。

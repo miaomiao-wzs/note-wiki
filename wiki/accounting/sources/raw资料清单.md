@@ -1,8 +1,8 @@
 ---
 module: accounting
 kind: source
-updated: 2026-08-13
-source_count: 5
+updated: 2026-11-23
+source_count: 6
 tags: [accounting, source-inventory]
 ---
 
@@ -12,11 +12,11 @@ tags: [accounting, source-inventory]
 
 ## 统计口径
 
-- `raw/accounting/` 当前物理有效原始资料：5 个。
-- 当前按 SHA-256 去重后的资料：5 份；按规范/主题去重后为 4 份。
-- 当前状态：财政部令第33号官方会计准则保留网页摘录和官网复制全文两种 raw 形态；另有 1 份成本核算实务参考和 2 份 2026-08 教育/实务参考文章，新增文章均为 `status: unknown`。两份 2022 年教材原始 PDF 均已移除，来源页保留为历史知识沉淀，不计入当前物理 raw 统计。
-- subject 分布：`accounting-practice` 5 份 raw 文件，按规范/主题去重后为 4 份；`economic-law` 当前无 raw 文件，已移除教材仅保留历史来源页。
-- 访问日期：2026-08-13。
+- `raw/accounting/` 当前物理有效原始资料：6 个。
+- 当前按 SHA-256 去重后的资料：6 份；按规范/主题去重后为 5 份。
+- 当前状态：财政部令第33号官方会计准则保留网页摘录和官网复制全文两种 raw 形态；另有 1 份成本核算实务参考、2 份 2026-08 教育/实务参考文章和 1 份 2026-11 成本公式剪藏，新增文章均为 `status: unknown`。两份 2022 年教材原始 PDF 均已移除，来源页保留为历史知识沉淀，不计入当前物理 raw 统计。
+- subject 分布：`accounting-practice` 6 份 raw 文件，按规范/主题去重后为 5 份；`economic-law` 当前无 raw 文件，已移除教材仅保留历史来源页。
+- 访问日期：2026-11-23。
 
 ## 已采集资料
 
@@ -29,6 +29,7 @@ tags: [accounting, source-inventory]
 | `raw/accounting/article/202607/2022初级会计实务官方教材电子版.pdf` | `accounting-practice` | 待版权页核验 | null | 2022 年教材，具体版次待核验 | 2022 | null | removed（原始 PDF 已移除；历史教育参考，非现行准则） | `e44d258cb058505181b8ec1c020f6a6050df59aa24cbde6f1376b8a5a31568c9` | [[wiki/accounting/sources/2022初级会计实务官方教材电子版]] |
 | `raw/accounting/article/202608/财务总监花了一周，搭建的财务部内部工作体系太清晰了，第一次见这么全面的财务部工作流程！.md` | `accounting-practice` | 待核验 | null | 2026-08 网络实务参考 | null | null | unknown（图片型教育/实务参考，不是企业制度或现行法规） | `7f190c3506afccd6cf356136ea29beff10d79fad0122e8d6c8d01fdd6c80b4a6` | [[wiki/accounting/sources/财务部内部工作体系]] |
 | `raw/accounting/article/202608/财务白痴学财务：第五十三课：合并报表的实务流程（ERP视角）.md` | `accounting-practice` | 待核验 | null | 2026-08 网络实务参考 | null | null | unknown（教育/实务参考，具体准则和系统行为待核验） | `e4cb6f67dcfd192030a4ded46389615b6ef0078093534722e8820227ad3c3b87` | [[wiki/accounting/sources/合并报表实务流程（ERP视角）]] |
+| `raw/accounting/article/202611/成本计算 50 个核心公式 拿来就能用.md` | `accounting-practice` | 待核验 | null | 2026-11 网络教育/实务参考 | null | null | unknown（成本公式速查，非现行准则或 SAP 配置依据） | `12b17fd3e8e571d82a42cfba16699a9984cb999f86a16b8a19fb02232c9f6228` | [[wiki/accounting/sources/成本计算50个核心公式]] |
 
 ## 待采集白名单
 

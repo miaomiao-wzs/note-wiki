@@ -119,6 +119,7 @@ FI 凭证记账是 SAP 财务会计中录入、预制、过账、修改、显示
 - [[wiki/fico/concepts/原因代码]]
 - [[wiki/fico/concepts/凭证追溯业务单据]]
 - [[wiki/fico/concepts/成本中心收入记账]]
+- [[wiki/fico/concepts/已过账凭证调整]]
 
 ## 参考来源
 - [[wiki/fico/sources/凭证记账]]
