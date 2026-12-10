@@ -39,3 +39,5 @@ CO 分摊分配用于在成本中心之间转移和分配费用。分摊使用�
 ## 参考来源
 - [[wiki/fico/sources/CO 分摊分配配置说明]]
 - [[wiki/fico/sources/分摊循环进阶]]
+- [[wiki/fico/sources/分摊与分配实操]]
+- [[wiki/fico/sources/重过账与直接作业分配]]

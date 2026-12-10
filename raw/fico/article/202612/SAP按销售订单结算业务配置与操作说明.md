@@ -15,7 +15,7 @@ tags:
 
 **图1：SAP系统按销售订单结算的配置逻辑（以20策略配置说明）**
 
-![图片](https://i-blog.csdnimg.cn/blog_migrate/81a192e3cf3a6bd021e6c7b7341797c7.png)
+![[raw/assets/SAP按销售订单结算-01-配置逻辑.png]]
 
 备注： SAP 生产模式和结算模式根据计划策略组来确定，通过策略组可以将产品归属到不同的生产模式，比如：本例将策略20分配物料主数据，代表这产品是MTO（按单生产）。
 
@@ -27,11 +27,11 @@ tags:
 
 配置路径：控制->产品成本控制->成本对象控制->按销售定单划分的产品成本->期末结算->结果分析
 
-![图片](https://i-blog.csdnimg.cn/blog_migrate/abf28e1301be17a6a6a13c9641fe30a0.png)
+![[raw/assets/SAP按销售订单结算-02-结果分析配置.png]]
 
 **图3:定义结果分析的评估方法配置说明（OKG3）**
 
-![图片](https://i-blog.csdnimg.cn/blog_migrate/56518511b111a04c6b5f8f23a5cd0107.png)
+![[raw/assets/SAP按销售订单结算-03-OKG3评估方法.png]]
 
 **SAP按销售订单结算业务操作流程说明**
 

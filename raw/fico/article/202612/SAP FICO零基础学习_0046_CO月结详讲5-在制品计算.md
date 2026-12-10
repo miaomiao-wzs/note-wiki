@@ -34,9 +34,9 @@ tags:
 下面我们来看看月结时前台的操作吧，以及举例跟大家详细说明一下其中的逻辑哈~
 
 1. **切换在制品期间 使用事务代码 [KKA0](https://zhida.zhihu.com/search?content_id=154590483&content_type=Article&match_order=1&q=KKA0&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3OTYzMDIwOTAsInEiOiJLS0EwIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6MTU0NTkwNDgzLCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibWF0Y2hfb3JkZXIiOjEsInpkX3Rva2VuIjpudWxsfQ.wysYDpeErEdPIwuScFJ9ZOxY7qrFfHSbUBNKSlop4zA&zhida_source=entity)**
-![](https://pic4.zhimg.com/v2-bdc8638b587e3c1b1c0d571910ce87bb_r.jpg)
+![[raw/assets/SAP在制品计算-01.jpg]]
 
-![](https://pic3.zhimg.com/v2-9c2f131e775760eca398fa7c6f6906bc_r.jpg)
+![[raw/assets/SAP在制品计算-02.jpg]]
 
 做在制品期间切换这个动作，在生产工单跨期的情况下很有意义。举个例子：
 
@@ -68,9 +68,9 @@ Cr：在产品 300CNY
 
 这个步骤只计算不过账噢~
 
-![](https://pic1.zhimg.com/v2-8b30fc4c41504401982b0ad8e6789dfc_r.jpg)
+![[raw/assets/SAP在制品计算-03.jpg]]
 
-![](https://pica.zhimg.com/v2-eefb72ccce83896431d8badfb3039c6a_r.jpg)
+![[raw/assets/SAP在制品计算-04.jpg]]
 
 WIP（期间更改）即当月的在制品金额=当期生产订单投入-当期生产订单产出
 
@@ -79,15 +79,15 @@ CO88过账时就是以当期在制品金额进行过账
 以上就是系统的操作哈，很简单噢~我们现在在生产机找一个10月的在制工单，计算检查一下当期的在制品金额数据是否正确哈~
 
 1. **使用事务代码FAGLL03找一个10月在制状态的工单，通过“在产品”科目查找一个订单**
-![](https://pic3.zhimg.com/v2-7c3bda9e6d7e6f60bcefca4f42095d32_r.jpg)
+![[raw/assets/SAP在制品计算-05.jpg]]
 
-![](https://pic3.zhimg.com/v2-3747c93f1dec616d1be1e91614b0f5a8_r.jpg)
+![[raw/assets/SAP在制品计算-06.jpg]]
 
 **2\. FB03输入该工单在制品转出的凭证编号 查看凭证明细**
 
 当然啦 在FAGLL03也可以看到在制品金额哈
 
-![](https://picx.zhimg.com/v2-46e9cead8dc5f23647ba160915a4d081_r.jpg)
+![[raw/assets/SAP在制品计算-07.jpg]]
 
 根据凭证可以看到，工单108453在10月份的在制金额为10398.17CNY
 
@@ -101,9 +101,9 @@ CO88过账时就是以当期在制品金额进行过账
 
 物料投入=当月物料实际使用数量\*物料标准价格
 
-![](https://picx.zhimg.com/v2-a142c34bb3b983d29e90afc486332879_r.jpg)
+![[raw/assets/SAP在制品计算-08.jpg]]
 
-![](https://pic4.zhimg.com/v2-9d88bcb261eb574544add91ff16c524d_r.jpg)
+![[raw/assets/SAP在制品计算-09.jpg]]
 
 **MB51得到工单108453的10月物料投入金额=8422.49CNY**
 
@@ -111,15 +111,15 @@ CO88过账时就是以当期在制品金额进行过账
 
 **工时的投入=当月实际报工数量\*当月实际作业类型单价**
 
-![](https://pic2.zhimg.com/v2-b5aa2a6d9e05e27a03fc509ba23ede47_r.jpg)
+![[raw/assets/SAP在制品计算-10.jpg]]
 
-![](https://pic2.zhimg.com/v2-0bba7acc6e41932c84f7d208ee3bb003_r.jpg)
+![[raw/assets/SAP在制品计算-11.jpg]]
 
 COOIS得到工单108453的实际报工为：机器时间257MIN，变动制费257MIN，固定制费257MIN
 
-![](https://pic3.zhimg.com/v2-c36e1a0cd6d4805534945ce9a44292ca_r.jpg)
+![[raw/assets/SAP在制品计算-12.jpg]]
 
-![](https://pic2.zhimg.com/v2-6d83093bf6974ea6d4f6a209945440fb_r.jpg)
+![[raw/assets/SAP在制品计算-13.jpg]]
 
 KSBT得到10月 [PTH](https://zhida.zhihu.com/search?content_id=154590483&content_type=Article&match_order=1&q=PTH&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3OTYzMDIwOTAsInEiOiJQVEgiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxNTQ1OTA0ODMsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.SjdRlJllOEfIt7KmgTQWSxNLQ7P2FiSxiuPi9ok3TYs&zhida_source=entity) 成本中心的作业类型单价为：机器时间=571.92CNY/1000MIN，变动制费=6145.60CNY/1000MIN，固定制费=969.95CNY/1000MIN
 
@@ -137,9 +137,9 @@ KSBT得到10月 [PTH](https://zhida.zhihu.com/search?content_id=154590483&conten
 
 **3）工单的产出计算 使用MB51查看该工单的产出**
 
-![](https://pic2.zhimg.com/v2-cf86e74ac6e6e50a9e041bf048ecc3f1_r.jpg)
+![[raw/assets/SAP在制品计算-14.jpg]]
 
-![](https://pic3.zhimg.com/v2-62250ff31ce97c5447ad44fb09cf0e66_r.jpg)
+![[raw/assets/SAP在制品计算-15.jpg]]
 
 工单产出=0CNY
 
@@ -149,7 +149,7 @@ KSBT得到10月 [PTH](https://zhida.zhihu.com/search?content_id=154590483&conten
 
 这个金额和FAGLL03或者FB03中在产品金额一致喔~
 
-![](https://pic4.zhimg.com/v2-0b35245d7fec4fd48eb6bfed83d89a15_r.jpg)
+![[raw/assets/SAP在制品计算-16.jpg]]
 
 所以我们的逻辑推算出的在产品金额和系统计算出的在产品金额一致，没有问题噢~
 

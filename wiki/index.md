@@ -2,7 +2,7 @@
 module: shared
 kind: index
 updated: 2026-12-08
-source_count: 112
+source_count: 116
 tags: []
 ---
 
@@ -128,6 +128,9 @@ tags: []
 - [[wiki/fico/sources/BOM与工艺路线]]：标准成本的数量结构
 - [[wiki/fico/sources/工作中心与作业类型]]：作业类型必须挂类别 43
 - [[wiki/fico/sources/作业计划与作业价格]]：计划分摊→分割→算价
+- [[wiki/fico/sources/成本中心设计]]：标准层级、类别与设计法则
+- [[wiki/fico/sources/分摊与分配实操]]：循环三零件、追踪因素与级联
+- [[wiki/fico/sources/重过账与直接作业分配]]：一次性搬运与五个工具选择
 
 **生产与结算**
 
@@ -137,6 +140,7 @@ tags: []
 - [[wiki/fico/sources/订单差异计算与差异变体]]：差异拆分与责任归属
 - [[wiki/fico/sources/工单结算]]：CO→FI 结算与差异三条去路
 - [[wiki/fico/sources/PP-CO集成报工成本流]]：报工为何不产生 FI 凭证
+- [[wiki/fico/sources/按销售订单结算]]：按单生产的无差异/有差异两种模式
 
 **物料账与成本中心**
 

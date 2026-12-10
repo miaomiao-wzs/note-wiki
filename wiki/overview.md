@@ -2,7 +2,7 @@
 module: shared
 kind: overview
 updated: 2026-11-23
-source_count: 112
+source_count: 116
 tags: []
 ---
 
@@ -20,8 +20,8 @@ tags: []
 
 ## 当前 raw 整理状态
 
-- 当前 `raw/` 下有效原始资料按文件口径共 112 个；按 SHA-256 去重当前为 112 个。`raw/Clippings/` 中 11 篇 Markdown 已于 2026-11-23 迁移到 FICO、SD、MM、PP 和 accounting 的 202611 目录；20 篇 Markdown 与 1 个 Excel 已于 2026-12-08 迁移到 `raw/fico/article/202612/`；18 张集成测试流程图归档到 `raw/assets/`，不重复计入原始资料。
-- FICO 当前 83 个模块内有效原始资料，详见 [[wiki/fico/sources/raw资料清单]]。
+- 当前 `raw/` 下有效原始资料按文件口径共 116 个；按 SHA-256 去重当前为 116 个。`raw/Clippings/` 中 11 篇 Markdown 已于 2026-11-23 迁移到 FICO、SD、MM、PP 和 accounting 的 202611 目录；24 篇 Markdown 与 1 个 Excel 已于 2026-12-08 与 2026-12-10 分批迁移到 `raw/fico/article/202612/`；18 张集成测试流程图归档到 `raw/assets/`，不重复计入原始资料。
+- FICO 当前 87 个模块内有效原始资料，详见 [[wiki/fico/sources/raw资料清单]]。
 - shared 当前 1 个跨模块项目集成测试 Markdown 已整理，详见 [[wiki/shared/sources/raw资料清单]]。
 - accounting 当前 6 个有效 raw 文件，按规范/主题去重为 5 份；两份 2022 年教材原始 PDF 已移除，但来源页和历史整理内容保留；新增网络教育/实务参考文章均标记 `status: unknown`，详见 [[wiki/accounting/sources/raw资料清单]]。
 - ABAP 当前 1 个有效原始资料已整理，详见 [[wiki/abap/sources/raw资料清单]]。
@@ -64,6 +64,7 @@ Claude 应主动根据问题检索 `wiki/` 中已有页面，并用中文给出�
 
 ## 最新补充
 
+- 2026-12-10：整理第二批剪藏，新增 4 个来源页：[[wiki/fico/sources/成本中心设计]]、[[wiki/fico/sources/分摊与分配实操]]、[[wiki/fico/sources/重过账与直接作业分配]]、[[wiki/fico/sources/按销售订单结算]]；删除 2 篇与 202612 重复的第 16、17 篇副本。CO 基础工具链（成本中心→分摊→重过账/作业分配）已补齐。
 - 2026-12-08：完成 `raw/Clippings/` 20 篇 Markdown 与 1 个 Excel 的模块归档，新增 21 个来源页、1 个概念页（在制品）、1 个实体页（`KKA0`），覆盖 CO 成本核算全链条：成本要素、物料计价、BOM 与工艺路线、作业类型与价格、生产订单、在制品、差异变体、工单结算、物料分类账与 CKMLCP、重估调整、分摊循环、成本中心弹性预算、PP-CO 集成，以及往来重分类科目配置。删除 1 篇与 202611 重复的剪藏。
 - 2026-11-23：完成 `raw/Clippings/` 11 篇剪藏的模块归档和知识沉淀，新增 11 个来源页、9 个概念页，覆盖成本构成结构、作业价格差异、生产订单差异、资产盘盈盘亏、预制凭证集团货币异常、SD 换货、SD 跨月配比、MM MRP、PP 离散/流程制造和成本计算公式。
 - 已整理 `F-02 特别总账录入` 相关来源页、概念页和综合操作手册。
